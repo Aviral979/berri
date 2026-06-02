@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gift Sets — Berri</title>
+  <meta name="description" content="Share the gift of premium artisanal yogurt with Berri luxury gift sets." />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/pages.css" />
+</head>
+<body>
+  <nav class="nav scrolled" id="main-nav">
+    <div class="nav__inner">
+      <a href="index.html" class="nav__brand">Berri<span class="nav__dot">.</span></a>
+      <ul class="nav__links">
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="our-story.html">Our Story</a></li>
+        <li><a href="our-process.html">Our Process</a></li>
+        <li><a href="index.html#reviews">Reviews</a></li>
+      </ul>
+      <div class="nav__actions">
+        <a href="shop.html" class="btn btn--nav">· Shop Now</a>
+      </div>
+    </div>
+  </nav>
+  
+  <div class="back-bar"><a href="javascript:history.back()" class="btn--back">Back</a></div>
+
+  <!-- PREMIUM HERO -->
+  <section class="page-hero page-hero--dark">
+    <div class="page-hero__content">
+      <div class="section-tag section-tag--light"><span class="section-tag__rule section-tag__rule--lavender"></span>Luxury Gifting</div>
+      <h1 class="page-hero__h1">The Gift of <em>Health</em></h1>
+      <p class="page-hero__sub">Delight your loved ones or corporate clients with our premium hand-crafted yogurt sets, packaged beautifully in custom eco-friendly cold boxes that keep them perfectly fresh.</p>
+    </div>
+    <div class="page-hero__image-wrap">
+      <img src="Assets/3.jpeg" alt="Berri Gift Sets Collection" class="page-hero__image" />
+    </div>
+  </section>
+
+  <!-- PRODUCTS GRID -->
+  <section class="page-section" style="background:var(--cream);">
+    <div class="page-section__inner">
+      <div style="text-align:center; max-width:700px; margin:0 auto 4rem auto;">
+        <div class="section-tag" style="justify-content:center;"><span class="section-tag__rule"></span>Curated Gifting Collections</div>
+        <h2 class="section-h2">Share Pure <em>Indulgence</em></h2>
+        <p class="page-body">From small gestures of gratitude to majestic festive hampers, select the perfect curation of our finest blueberry yogurt blends.</p>
+      </div>
+
+      <div class="gift-customizer">
+        <!-- Gift Item 1 -->
+        <div class="gift-card">
+          <div class="gift-card__img-wrap">
+            <img src="Assets/5.jpeg" alt="The Tasting Box" class="gift-card__img" />
+          </div>
+          <div class="gift-card__content">
+            <h3 class="gift-card__title">The Tasting Box</h3>
+            <div class="gift-card__price">₹ 299</div>
+            <p class="gift-card__desc">A beautiful mini chest featuring 4 snack-size cups (100g) of our classic flavors and an elegant wooden tasting spoon.</p>
+            <button class="btn btn--outline" style="width:100%; justify-content:center;" onclick="alert('The Tasting Box added to cart!')">Add to Cart</button>
+          </div>
+        </div>
+
+        <!-- Gift Item 2 -->
+        <div class="gift-card">
+          <div class="gift-card__img-wrap">
+            <img src="Assets/8.jpeg" alt="The Connoisseur Set" class="gift-card__img" />
+          </div>
+          <div class="gift-card__content">
+            <h3 class="gift-card__title">The Connoisseur Set</h3>
+            <div class="gift-card__price">₹ 999</div>
+            <p class="gift-card__desc">A solid pine wood presentation box filled with 4 premium 400g glass jars, complete with two custom solid brass serving spoons.</p>
+            <button class="btn btn--filled" style="width:100%; justify-content:center;" onclick="alert('The Connoisseur Set added to cart!')">Add to Cart</button>
+          </div>
+        </div>
+
+        <!-- Gift Item 3 -->
+        <div class="gift-card">
+          <div class="gift-card__img-wrap">
+            <img src="Assets/9.jpeg" alt="The Grand Celebration Box" class="gift-card__img" />
+          </div>
+          <div class="gift-card__content">
+            <h3 class="gift-card__title">Grand Celebration Box</h3>
+            <div class="gift-card__price">₹ 1,499</div>
+            <p class="gift-card__desc">The ultimate corporate or festive gift hamper: 6 family bowls (800g), custom handmade ceramic bowls, and custom chilled storage bags.</p>
+            <button class="btn btn--outline" style="width:100%; justify-content:center;" onclick="alert('The Grand Celebration Box added to cart!')">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CORPORATE & CUSTOM INQUIRY FORM -->
+  <section class="page-section" style="background:#fff; padding:6rem 0;">
+    <div class="page-section__inner">
+      <div style="text-align:center; max-width:700px; margin:0 auto 3rem auto;">
+        <div class="section-tag" style="justify-content:center;"><span class="section-tag__rule"></span>Bespoke Curation</div>
+        <h2 class="section-h2">Corporate & Bulk <em>Gifting</em></h2>
+        <p class="page-body">Want custom branding, personalized gift tags, or deliveries sent to multiple client locations? Reach out to our concierge service.</p>
+      </div>
+
+      <div class="premium-form" style="margin-top:0;">
+        <form onsubmit="submitGiftingInquiry(event)">
+          <div class="premium-form__group">
+            <label class="premium-form__label">Company Name</label>
+            <input type="text" id="gift-company" class="premium-form__input" placeholder="e.g. Acme Corporation" required />
+          </div>
+          <div class="premium-form__group">
+            <label class="premium-form__label">Contact Person</label>
+            <input type="text" id="gift-contact" class="premium-form__input" placeholder="e.g. Siddharth Mehta" required />
+          </div>
+          <div class="premium-form__group">
+            <label class="premium-form__label">Work Email</label>
+            <input type="email" id="gift-email" class="premium-form__input" placeholder="e.g. corporate@acme.com" required />
+          </div>
+          <div class="premium-form__group">
+            <label class="premium-form__label">Estimated Quantity</label>
+            <select id="gift-qty" class="premium-form__input" required>
+              <option value="10-50">10 – 50 boxes</option>
+              <option value="50-200">50 – 200 boxes</option>
+              <option value="200+">More than 200 boxes</option>
+            </select>
+          </div>
+          <div class="premium-form__group">
+            <label class="premium-form__label">Requirements & Customizations</label>
+            <textarea id="gift-notes" class="premium-form__input" rows="3" placeholder="Tell us about your custom message, color palette, or dynamic delivery needs..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn--filled" style="width:100%; justify-content:center; padding:1rem; font-size:0.85rem; border-radius:4px; margin-top:1rem;">Submit Inquiry</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <script>
+    function submitGiftingInquiry(event) {
+      event.preventDefault();
+      const name = document.getElementById('gift-contact').value;
+      const company = document.getElementById('gift-company').value;
+      alert(`Thank you, ${name}! Your inquiry for ${company} bulk orders has been successfully recorded. Our gifting concierge will get back to you within 24 hours.`);
+      window.location.href = 'index.html';
+    }
+  </script>
+
+  <footer class="footer">
+    <div class="footer__top">
+      <div class="footer__brand-col">
+        <a href="index.html" class="footer__wordmark">Berri<span class="footer__dot">.</span></a>
+        <p class="footer__brand-desc">India's premium blueberry yogurt. Crafted slow. Delivered cold. Made with nothing but the truth.</p>
+      </div>
+      <div class="footer__col">
+        <div class="footer__col-title">Shop</div>
+        <ul class="footer__links">
+          <li><a href="index.html#products">Classic 400g</a></li>
+          <li><a href="index.html#products">Family 800g</a></li>
+          <li><a href="subscription.html">Subscription Box</a></li>
+          <li><a href="gifts.html">Gift Sets</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <div class="footer__col-title">Company</div>
+        <ul class="footer__links">
+          <li><a href="our-story.html">Our Story</a></li>
+          <li><a href="our-process.html">Our Process</a></li>
+          <li><a href="careers.html">Careers</a></li>
+          <li><a href="press.html">Press</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__divider"></div>
+    <div class="footer__bottom">
+      <span>© 2026 Berri Foods Pvt. Ltd. All rights reserved.</span>
+    </div>
+  </footer>
+</body>
+</html>

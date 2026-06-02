@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Customer Service — Berri</title>
+  <meta name="description"
+    content="Get in touch with Berri's customer service team for any inquiries about our premium blueberry yogurt." />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/pages.css" />
+</head>
+
+<body>
+  <nav class="nav scrolled" id="main-nav">
+    <div class="nav__inner">
+      <a href="index.html" class="nav__brand">Berri<span class="nav__dot">.</span></a>
+      <ul class="nav__links">
+        <li><a href="index.html#products">Shop</a></li>
+        <li><a href="our-story.html">Our Story</a></li>
+        <li><a href="our-process.html">Our Process</a></li>
+        <li><a href="index.html#reviews">Reviews</a></li>
+      </ul>
+      <div class="nav__actions">
+        <a href="index.html#products" class="btn btn--nav">· Shop Now</a>
+      </div>
+    </div>
+  </nav>
+
+  <div class="back-bar"><a href="javascript:history.back()" class="btn--back">Back</a></div>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero page-hero--dark">
+    <div class="page-hero__content">
+      <div class="section-tag section-tag--light"><span
+          class="section-tag__rule section-tag__rule--lavender"></span>Support</div>
+      <h1 class="page-hero__h1">Customer <em>Service</em></h1>
+      <p class="page-hero__sub">Have a question about your order, our process, or just want to talk about yogurt? We're
+        here to help.</p>
+    </div>
+    <div class="page-hero__image-wrap">
+      <img src="Assets/11.jpeg" alt="Berri Customer Service" class="page-hero__image" />
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section class="page-section" style="background: var(--cream);">
+    <div class="page-section__inner page-section__inner--two-col">
+      <div class="page-section__text">
+        <div class="section-tag"><span class="section-tag__rule"></span>Get In Touch</div>
+        <h2 class="section-h2">We'd love to <em>hear from you</em>.</h2>
+        <p class="page-body">Whether you have a question about our subscription plans, need help with an existing order,
+          or are inquiring about corporate gifting, our concierge team is always available.</p>
+
+        <div style="margin-top: 3rem;">
+          <div style="margin-bottom: 2rem;">
+            <h4
+              style="font-family: 'Cormorant Garamond', serif; font-size: 1.2rem; color: var(--navy); margin-bottom: 0.5rem;">
+              Email Us</h4>
+            <p style="font-size: 0.9rem; color: var(--text-mid);">aviralkumar9793@gmail.com</p>
+          </div>
+          <div style="margin-bottom: 2rem;">
+            <h4
+              style="font-family: 'Cormorant Garamond', serif; font-size: 1.2rem; color: var(--navy); margin-bottom: 0.5rem;">
+              Call Us</h4>
+            <p style="font-size: 0.9rem; color: var(--text-mid);">+91 9140225113<br><span
+                style="font-size: 0.8rem; opacity: 0.7;">(Mon-Sat, 9AM to 6PM)</span></p>
+          </div>
+          <div>
+            <h4
+              style="font-family: 'Cormorant Garamond', serif; font-size: 1.2rem; color: var(--navy); margin-bottom: 0.5rem;">
+              Our Kitchen</h4>
+            <p style="font-size: 0.9rem; color: var(--text-mid); line-height: 1.6;">Berri Foods Pvt. Ltd.<br>Sector 44,
+              Gurugram<br>Haryana 122003, India</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="premium-form">
+        <h3 class="premium-form__title">Send a Message</h3>
+        <p class="premium-form__desc">Fill out the form below and we'll get back to you within 24 hours.</p>
+
+        <form id="contact-form">
+          <div class="premium-form__group">
+            <label class="premium-form__label">Full Name</label>
+            <input type="text" class="premium-form__input" name="Name" required placeholder="Jane Doe" />
+          </div>
+
+          <div class="premium-form__group">
+            <label class="premium-form__label">Email Address</label>
+            <input type="email" class="premium-form__input" name="Email" required placeholder="jane@example.com" />
+          </div>
+
+          <div class="premium-form__group">
+            <label class="premium-form__label">Subject</label>
+            <select class="premium-form__input" name="Subject" required>
+              <option value="General Inquiry">General Inquiry</option>
+              <option value="Order Issue">Order Issue</option>
+              <option value="Subscription Modification">Subscription Modification</option>
+              <option value="Feedback">Feedback</option>
+            </select>
+          </div>
+
+          <div class="premium-form__group">
+            <label class="premium-form__label">Message</label>
+            <textarea class="premium-form__input" name="Message" rows="4" required
+              placeholder="How can we help you?"></textarea>
+          </div>
+
+          <input type="hidden" name="_subject" value="New Customer Service Message - Berri">
+          <input type="hidden" name="_captcha" value="false">
+
+          <button type="submit" class="btn btn--filled premium-form__btn" id="contact-submit-btn">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer__top">
+      <div class="footer__brand-col">
+        <a href="index.html" class="footer__wordmark">Berri<span class="footer__dot">.</span></a>
+        <p class="footer__brand-desc">India's premium blueberry yogurt. Crafted slow. Delivered cold. Made with nothing
+          but the truth.</p>
+        <a href="adm.html" class="footer__adm-link"
+          style="display:inline-block; margin-top:8px; font-size:11px; color:inherit; opacity:0.6; text-decoration:none; transition:opacity 0.2s;">adm</a>
+        <div class="footer__socials">
+          <a href="#" class="footer__social"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+            </svg></a>
+          <a href="#" class="footer__social"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+            </svg></a>
+          <a href="#" class="footer__social"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path
+                d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z">
+              </path>
+            </svg></a>
+          <a href="#" class="footer__social"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path
+                d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z">
+              </path>
+              <polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon>
+            </svg></a>
+        </div>
+      </div>
+      <div class="footer__col">
+        <div class="footer__col-title">Company</div>
+        <ul class="footer__links">
+          <li><a href="our-story.html">Our Story</a></li>
+          <li><a href="our-process.html">Our Process</a></li>
+          <li><a href="sustainability.html">Sustainability</a></li>
+          <li><a href="contact.html">Customer Service</a></li>
+          <li><a href="careers.html">Careers</a></li>
+          <li><a href="press.html">Press</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <div class="footer__col-title">Legal</div>
+        <ul class="footer__links">
+          <li><a href="privacy.html">Privacy Policy</a></li>
+          <li><a href="terms.html">Terms of Service</a></li>
+          <li><a href="refunds.html">Refund Policy</a></li>
+          <li><a href="shipping.html">Shipping Policy</a></li>
+          <li><a href="cookies.html">Cookie Policy</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__divider"></div>
+    <div class="footer__bottom">
+      <span>FSSAI Lic. No. 10019022007153 · © 2026 Berri Foods Pvt. Ltd. All rights reserved.</span>
+      <div class="footer__bottom-links"><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a
+          href="refunds.html">Returns</a></div>
+    </div>
+    <div class="footer__disclaimer">⚠️ Disclaimer: All data, names, reviews, statistics, addresses, contact details, and
+      business information on this website are entirely fictional and created for design/demonstration purposes only.
+      This is not a real company or product.</div>
+  </footer>
+
+  <script>
+    // Handle form submission with FormSubmit API
+    document.getElementById('contact-form').addEventListener('submit', function (e) {
+      e.preventDefault();
+
+      const btn = document.getElementById('contact-submit-btn');
+      const originalText = btn.textContent;
+      btn.textContent = 'Sending...';
+      btn.disabled = true;
+
+      const formData = new FormData(this);
+
+      fetch('https://formsubmit.co/ajax/aviralkumar9793@gmail.com', {
+        method: 'POST',
+        body: formData,
+        headers: {
+          'Accept': 'application/json'
+        }
+      })
+        .then(response => response.json())
+        .then(data => {
+          if (data.success) {
+            btn.textContent = 'Message Sent ✓';
+            btn.style.background = '#4a7a5a'; // Success green
+            this.reset();
+          } else {
+            throw new Error('Form submission failed');
+          }
+        })
+        .catch(error => {
+          console.error('Error:', error);
+          btn.textContent = 'Error - Try Again';
+          btn.style.background = '#d9534f'; // Error red
+          setTimeout(() => {
+            btn.textContent = originalText;
+            btn.style.background = '';
+            btn.disabled = false;
+          }, 3000);
+        });
+    });
+  </script>
+</body>
+
+</html>

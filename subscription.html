@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Subscription Box — Berri</title>
+  <meta name="description" content="Subscribe to Berri and get fresh, premium blueberry yogurt delivered to your doorstep." />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/pages.css" />
+  <style>
+    /* Inline helper classes for interactive select logic */
+    .sub-card.selected {
+      border-color: var(--berry) !important;
+      box-shadow: 0 10px 30px rgba(74, 45, 122, 0.15) !important;
+      background: var(--cream) !important;
+    }
+  </style>
+</head>
+<body>
+  <nav class="nav scrolled" id="main-nav">
+    <div class="nav__inner">
+      <a href="index.html" class="nav__brand">Berri<span class="nav__dot">.</span></a>
+      <ul class="nav__links">
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="our-story.html">Our Story</a></li>
+        <li><a href="our-process.html">Our Process</a></li>
+        <li><a href="index.html#reviews">Reviews</a></li>
+      </ul>
+      <div class="nav__actions">
+        <a href="shop.html" class="btn btn--nav">· Shop Now</a>
+      </div>
+    </div>
+  </nav>
+  
+  <div class="back-bar"><a href="javascript:history.back()" class="btn--back">Back</a></div>
+
+  <!-- PREMIUM HERO -->
+  <section class="page-hero page-hero--dark">
+    <div class="page-hero__content">
+      <div class="section-tag section-tag--light"><span class="section-tag__rule section-tag__rule--lavender"></span>Subscribe & Save</div>
+      <h1 class="page-hero__h1">The Berri <em>Box</em></h1>
+      <p class="page-hero__sub">Elevate your daily breakfast ritual. Get India's premium blueberry yogurt delivered fresh and cold-chain guaranteed straight to your kitchen — on your schedule.</p>
+    </div>
+    <div class="page-hero__image-wrap">
+      <img src="Assets/2.jpeg" alt="Berri Subscription Box" class="page-hero__image" />
+    </div>
+  </section>
+
+  <!-- BENEFITS GRID -->
+  <section class="page-section" style="background:#fff; padding:6rem 0 3rem 0;">
+    <div class="page-section__inner">
+      <div class="sustain-grid" style="margin-top:0;">
+        <div class="sustain-card" style="text-align:center;">
+          <div class="sustain-card__icon">🚚</div>
+          <h3 class="sustain-card__title">Free Cold Delivery</h3>
+          <p class="sustain-card__body">Guaranteed 2°C–8°C cold chain transport ensures perfect texture and freshness directly to your doorstep.</p>
+        </div>
+        <div class="sustain-card" style="text-align:center;">
+          <div class="sustain-card__icon">💰</div>
+          <h3 class="sustain-card__title">Save 15% Always</h3>
+          <p class="sustain-card__body">Every subscription shipment comes with a flat 15% discount compared to one-time orders.</p>
+        </div>
+        <div class="sustain-card" style="text-align:center;">
+          <div class="sustain-card__icon">🔄</div>
+          <h3 class="sustain-card__title">Pause or Cancel</h3>
+          <p class="sustain-card__body">Going out of town? Simply pause, delay, or cancel your subscription plans at any time with one click.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PLANS & CUSTOMIZER -->
+  <section class="page-section" style="background:var(--cream); padding:5rem 0;">
+    <div class="page-section__inner">
+      <div style="text-align:center; max-width:700px; margin:0 auto 3rem auto;">
+        <div class="section-tag" style="justify-content:center;"><span class="section-tag__rule"></span>Step 1: Choose Your Plan</div>
+        <h2 class="section-h2">Select a Box <em>Size</em></h2>
+        <p class="page-body">Choose a package that fits your lifestyle. You can always change your selection later.</p>
+      </div>
+
+      <div class="sub-customizer">
+        <!-- Plan 1 -->
+        <div class="sub-card active selected" id="plan-weekly" onclick="selectPlan('weekly', 'Weekly Starter Box', 899)">
+          <div class="sub-card__badge">Starter</div>
+          <h3 class="sub-card__title">Weekly Box</h3>
+          <div class="sub-card__price">₹ 899 <span>/ week</span></div>
+          <ul class="sub-card__features">
+            <li>4x Classic Blueberry (400g)</li>
+            <li>Ideal for couples / small families</li>
+            <li>Delivered fresh every Monday</li>
+            <li>Free insulated cold-box</li>
+          </ul>
+          <button class="btn btn--outline" style="width:100%; justify-content:center;">Select Plan</button>
+        </div>
+
+        <!-- Plan 2 -->
+        <div class="sub-card" id="plan-biweekly" onclick="selectPlan('biweekly', 'Bi-Weekly Family Box', 1699)">
+          <div class="sub-card__badge" style="background:var(--gold);">Most Popular</div>
+          <h3 class="sub-card__title">Family Box</h3>
+          <div class="sub-card__price">₹ 1,699 <span>/ 2 weeks</span></div>
+          <ul class="sub-card__features">
+            <li>8x Classic Blueberry (400g)</li>
+            <li>Great for regular yogurt lovers</li>
+            <li>Delivered every alternate Tuesday</li>
+            <li>Includes surprise seasonal toppings</li>
+          </ul>
+          <button class="btn btn--outline" style="width:100%; justify-content:center;">Select Plan</button>
+        </div>
+
+        <!-- Plan 3 -->
+        <div class="sub-card" id="plan-monthly" onclick="selectPlan('monthly', 'Mega Feast Box', 2999)">
+          <div class="sub-card__badge">Mega Value</div>
+          <h3 class="sub-card__title">Mega Box</h3>
+          <div class="sub-card__price">₹ 2,999 <span>/ month</span></div>
+          <ul class="sub-card__features">
+            <li>6x Family Bowls (800g)</li>
+            <li>Best value for high consumption</li>
+            <li>Delivered once a month</li>
+            <li>Complimentary copper yogurt spoon</li>
+          </ul>
+          <button class="btn btn--outline" style="width:100%; justify-content:center;">Select Plan</button>
+        </div>
+      </div>
+
+      <!-- Step 2: Shipping Form -->
+      <div class="premium-form" id="subscription-checkout">
+        <div class="section-tag" style="margin-bottom:1rem;"><span class="section-tag__rule"></span>Step 2: Shipping & Delivery</div>
+        <h3 class="section-h2" style="font-size:2rem; margin-bottom:1.5rem;">Confirm <em>Details</em></h3>
+        
+        <div style="background:var(--pale-lilac); padding:1rem; border-radius:6px; margin-bottom:2rem; font-size:0.85rem; display:flex; justify-content:space-between; align-items:center;">
+          <div>
+            <strong style="color:var(--navy);">Selected Plan:</strong> <span id="summary-name">Weekly Starter Box</span>
+          </div>
+          <div>
+            <strong style="color:var(--navy); font-size:1.1rem;" id="summary-price">₹ 899</strong>
+          </div>
+        </div>
+
+        <form onsubmit="submitSubscription(event)">
+          <div class="premium-form__group">
+            <label class="premium-form__label">Full Name</label>
+            <input type="text" id="cust-name" class="premium-form__input" placeholder="e.g. Siddharth Mehta" required />
+          </div>
+          <div class="premium-form__group">
+            <label class="premium-form__label">Email Address</label>
+            <input type="email" id="cust-email" class="premium-form__input" placeholder="e.g. sid@gmail.com" required />
+          </div>
+          <div class="premium-form__group">
+            <label class="premium-form__label">Delivery Address</label>
+            <textarea id="cust-address" class="premium-form__input" rows="3" placeholder="Flat No, Building, Street, City, Pincode" required></textarea>
+          </div>
+          <div class="premium-form__group">
+            <label class="premium-form__label">Delivery Notes (Optional)</label>
+            <input type="text" id="cust-notes" class="premium-form__input" placeholder="e.g. Ring doorbell, leave with guard" />
+          </div>
+          <button type="submit" class="btn btn--filled" style="width:100%; justify-content:center; padding:1rem; font-size:0.85rem; border-radius:4px; margin-top:1rem;">Activate Subscription</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- JS Interactivity -->
+  <script>
+    let selectedPlanId = 'weekly';
+    let selectedPlanName = 'Weekly Starter Box';
+    let selectedPlanPrice = 899;
+
+    function selectPlan(id, name, price) {
+      // Remove class from all cards
+      document.querySelectorAll('.sub-card').forEach(card => {
+        card.classList.remove('selected');
+        card.querySelector('.btn').innerHTML = 'Select Plan';
+        card.querySelector('.btn').className = 'btn btn--outline';
+      });
+
+      // Add to selected
+      const activeCard = document.getElementById('plan-' + id);
+      activeCard.classList.add('selected');
+      activeCard.querySelector('.btn').innerHTML = 'Selected ✓';
+      activeCard.querySelector('.btn').className = 'btn btn--filled';
+
+      selectedPlanId = id;
+      selectedPlanName = name;
+      selectedPlanPrice = price;
+
+      // Update summary
+      document.getElementById('summary-name').innerText = name;
+      document.getElementById('summary-price').innerText = '₹ ' + price.toLocaleString('en-IN');
+      
+      // Scroll smoothly to form
+      document.getElementById('subscription-checkout').scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+
+    function submitSubscription(event) {
+      event.preventDefault();
+      const name = document.getElementById('cust-name').value;
+      const email = document.getElementById('cust-email').value;
+      alert(`Congratulations ${name}! Your subscription for "${selectedPlanName}" has been activated. A confirmation email has been sent to ${email}.`);
+      window.location.href = 'index.html';
+    }
+
+    // Set default on load
+    window.onload = function() {
+      selectPlan('weekly', 'Weekly Starter Box', 899);
+    }
+  </script>
+
+  <footer class="footer">
+    <div class="footer__top">
+      <div class="footer__brand-col">
+        <a href="index.html" class="footer__wordmark">Berri<span class="footer__dot">.</span></a>
+        <p class="footer__brand-desc">India's premium blueberry yogurt. Crafted slow. Delivered cold. Made with nothing but the truth.</p>
+      </div>
+      <div class="footer__col">
+        <div class="footer__col-title">Shop</div>
+        <ul class="footer__links">
+          <li><a href="index.html#products">Classic 400g</a></li>
+          <li><a href="index.html#products">Family 800g</a></li>
+          <li><a href="subscription.html">Subscription Box</a></li>
+          <li><a href="gifts.html">Gift Sets</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <div class="footer__col-title">Company</div>
+        <ul class="footer__links">
+          <li><a href="our-story.html">Our Story</a></li>
+          <li><a href="our-process.html">Our Process</a></li>
+          <li><a href="careers.html">Careers</a></li>
+          <li><a href="press.html">Press</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__divider"></div>
+    <div class="footer__bottom">
+      <span>© 2026 Berri Foods Pvt. Ltd. All rights reserved.</span>
+    </div>
+  </footer>
+</body>
+</html>
